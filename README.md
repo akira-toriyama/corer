@@ -38,10 +38,10 @@ Three rounds of tests, on 2026-12-25. Claude wrote every expression.
 
 In JavaScript, that most common mistake gives `undefined` and exits 0: a failure that `jq` stops would pass in silence.
 
-**The strongest case for building it anyway**: it would be cheap. The prototype's wrapper on `goja` was 70 lines, and
-516 of 521 JavaScript answers ran on it unchanged. `gojq`, the Go implementation of `jq` (v0.12.16), is 9,929 lines
-without its tests. With so little to lose, wanting a tool to keep fixing could be reason enough. The decision was still
-not to build it.
+**The strongest case for building it anyway**: it would be cheap. A trial wrapper that runs JavaScript on `goja` was 70
+lines, and 516 of the 521 right JavaScript answers ran on it unchanged. `gojq`, the Go implementation of `jq`
+(v0.12.16), is 9,929 lines without its tests. With so little to lose, wanting a tool to keep fixing could be reason
+enough. The decision was still not to build it.
 
 ## If it is ever rebuilt
 
